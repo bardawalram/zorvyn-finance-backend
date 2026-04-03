@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+db.sqlite3
+finance.db
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
